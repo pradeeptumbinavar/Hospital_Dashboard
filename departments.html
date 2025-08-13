@@ -1,0 +1,39 @@
+<!-- departments.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Departments</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="js/common.js" defer></script>
+<script src="js/departments.js" defer></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Hospital Manager</a>
+    <ul class="navbar-nav">
+      <li class="nav-item"><a class="nav-link " href="dashboard.html">Dashboard</a></li>
+      <li class="nav-item"><a class="nav-link" href="patients.html">Patients</a></li>
+      <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+      <li class="nav-item"><a class="nav-link active" href="departments.html">Departments</a></li>
+      <li class="nav-item"><a class="nav-link" href="appointments.html">Appointments</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="container mt-4">
+  <h3>Add Department</h3>
+  <form id="departmentForm" class="row g-3">
+    <div class="col-md-6"><input type="text" id="deptName" placeholder="Department Name" class="form-control" required></div>
+    <div class="col-md-6"><input type="text" id="deptDesc" placeholder="Description" class="form-control"></div>
+    <div class="col-12"><button class="btn btn-success">Add Department</button></div>
+  </form>
+
+  <h4 class="mt-4">Departments List</h4>
+  <table class="table table-bordered mt-2">
+    <thead><tr><th>Name</th><th>Description</th></tr></thead>
+    <tbody id="departmentsTable"></tbody>
+  </table>
+</div>
+</body>
+</html>
